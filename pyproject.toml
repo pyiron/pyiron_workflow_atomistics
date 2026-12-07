@@ -1,7 +1,7 @@
 [build-system]
 requires = [
     "setuptools",
-    "versioneer[toml]==0.29",
+    "versioneer[toml]==0.30",
 ]
 build-backend = "setuptools.build_meta"
 
